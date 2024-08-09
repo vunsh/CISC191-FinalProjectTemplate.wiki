@@ -1,0 +1,1 @@
+Module #3 is covered by the separation of methods into multiple classes. Ex: FallingBlock.java, GameController.java, etc.
