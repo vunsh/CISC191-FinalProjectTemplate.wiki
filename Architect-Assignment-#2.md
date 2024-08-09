@@ -1,0 +1,1 @@
+Welcome to the home page for Vunsh's Architect Assignment #2. Here, Vunsh will breakdown the code snippets and functionalities that fulfill every (or almost every) module's requirements.
