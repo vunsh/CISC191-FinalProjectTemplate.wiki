@@ -1,0 +1,1 @@
+Module #2 is covered in the essence of the entire game, as it is built on JavaFX.
